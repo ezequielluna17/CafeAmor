@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Café amor</title>
+    <link rel="stylesheet" href="estilos.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="shortcut icon" href="images/granos-de-cafe.png" type="image/x-icon">
+</head>
+<body>
+
+    <header class="header">
+        <img class="header__img" src="images/logo.png" alt="Logo Café amor">
+            <div class="div2">
+                <a href="/favoritos.html" class="header__estrella">&#9733;</a>
+                <img class="header__carrito" src="images/carrito-de-compras.png" alt="">
+                <div class="header__productos"><span id="productos">0</span></div>
+                <div class="header__total">Total:$<span id="total">0</span></div>
+            </div>
+    </header>
+
+    <main >
+
+        <section class="container">
+            <img id="containerImg" class="container__img" src="" alt="">
+            <div id="datos" class="datos">
+                <h2 id="detallesTitulo" class="datos__titulo"></h2>
+                <!-- <h4 id="detallesCategoria" class="datos__categoria"></h4> -->
+                <p id="detallesDescripcion" class="datos__descripcion"></p>
+                <p id="detallesPrecio" class="precio__descripcion"></p>
+                    <div id="detallesButtons" class="detalles__buttons">
+                        <button id="agregarFav" class="btn btn-outline-danger "> Agregar a favoritos</button>
+                        <button id="agregarCarrito" class="btn btn-outline-danger ">Agregar al carrito</button>
+                    </div>
+            </div>
+        </section>
+
+    </main>
+
+  <footer class="footer">
+        <img class="footer__logo" src="images/logo.png" alt="Logo Café Amor">
+    
+        <div class="footer__contenido">
+            <div class="footer__redes">
+                <a href="#"><img src="images/facebook (1).png" alt="Facebook"></a>
+                <a href="#"><img src="images/tiktok.png" alt="Tiktok"></a>
+                <a href="#"><img src="images/instagram.png" alt="Instagram"></a>
+            </div>
+    
+            <div class="footer__contacto">
+                <p>Dirección: Av. Espora 1234</p>
+                <p>Teléfono: +54 12345678</p>
+                <p>Email: email@falso.com</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/data.js"></script>
+    <script src="js/detalles.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>
